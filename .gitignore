@@ -1,0 +1,8 @@
+bilibili_potplayer_app.json
+*.m3u
+build/
+dist/
+dist_installer/
+__pycache__/
+*.pyc
+*.spec
